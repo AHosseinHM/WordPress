@@ -1,0 +1,201 @@
+/* =================================================_
+   WooCommerce Product Reviews Custom CSS
+   Brand Color: #6150FB
+   Font Family: Estedad (فونت استعداد)
+   ================================================= */
+
+#reviews {
+    font-family: 'Estedad', sans-serif !important;
+    color: #2D3748;
+}
+
+/* عنوان بخش نظرات */
+#reviews h2.woocommerce-Reviews-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #1A202C;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+#reviews h2.woocommerce-Reviews-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 45px;
+    height: 3px;
+    background-color: #6150FB;
+    border-radius: 2px;
+}
+
+/* لیست نظرات */
+#reviews .commentlist {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 40px 0;
+}
+
+#reviews .commentlist li.comment {
+    margin-bottom: 20px;
+}
+
+.comment-text{
+    background: #FFFFFF !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 16px !important;
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02) !important;
+    margin: 0!important
+}
+
+
+selector img{
+    display: none;
+}
+#reviews .commentlist .meta strong {
+    color: #2D3748;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+/* ستاره‌های امتیازدهی */
+#reviews .star-rating {
+    color: #F6AD55 !important; /* رنگ ستاره‌های زرد/طلایی */
+    font-size: 0.9rem;
+}
+
+/* متن دیدگاه */
+#reviews .commentlist .description p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #4A5568;
+    margin: 0;
+}
+
+/* فرم ارسال نظر (Review Form) */
+#review_form_wrapper {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+#review_form_wrapper .comment-reply-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #1A202C;
+    margin-bottom: 20px;
+    display: block;
+}
+
+/* فیلدهای فرم */
+#review_form p {
+    margin-bottom: 20px;
+}
+
+#review_form label {
+    font-weight: 500 !important;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #4A5568;
+    margin-bottom: 9px;
+    ;
+}
+
+#review_form input[type="text"],
+#review_form input[type="email"],
+#review_form textarea {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    background-color: #FDFDFD;
+    font-family: 'Estedad', sans-serif;
+    font-size: 0.95rem;
+    color: #2D3748;
+    transition: all 0.2s ease;
+    margin-top: 8px;
+}
+
+#review_form input[type="text"]:focus,
+#review_form input[type="email"]:focus,
+#review_form textarea:focus {
+    border-color: #6150FB;
+    box-shadow: 0 0 0 3px rgba(97, 80, 251, 0.15);
+    background-color: #FFFFFF;
+    outline: none;
+}
+
+/* ستاره‌های امتیازدهی در فرم */
+#review_form .comment-form-rating {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+#review_form p.stars a {
+    color: #6150FB !important;
+    font-size: 1.1rem;
+}
+
+/* دکمه ارسال */
+#review_form .form-submit input[type="submit"] {
+    background-color: #6150FB !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 12px 28px !important;
+    font-family: 'Estedad', sans-serif !important;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 12px rgba(97, 80, 251, 0.3) !important;
+}
+
+#review_form .form-submit input[type="submit"]:hover {
+    background-color: #4E3FE6 !important;
+    box-shadow: 0 6px 16px rgba(97, 80, 251, 0.4) !important;
+    transform: translateY(-1px);
+}
+selector h2 , selector .comment-reply-title{
+    font-size:17px!important;
+    margin: 0;
+    font-weight: 600!important
+}
+#review_form_wrapper{
+    padding: 15px;
+}
+/* قرار گرفتن فیلد نام و ایمیل کنار هم در دسکتاپ */
+@media (min-width: 768px) {
+    #review_form .comment-form-author,
+    #review_form .comment-form-email {
+        width: 48% !important;
+        display: inline-block !important;
+        box-sizing: border-box !important;
+    }
+
+    #review_form .comment-form-author {
+        float: right !important;
+        margin-left: 4% !important;
+    }
+
+    #review_form .comment-form-email {
+        float: right !important;
+        margin-left: 0 !important;
+    }
+    
+    /* پاکسازی شناوری بعد از فیلدها */
+    #review_form .comment-form-author::after,
+    #review_form .comment-form-email::after {
+        content: "";
+        display: table;
+        clear: both;
+    }
+}
+#review_form textarea {
+    height: 100px!important
+}
